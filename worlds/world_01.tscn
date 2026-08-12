@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://bd4jc2wqwybhx"]
+
+[ext_resource type="Texture2D" uid="uid://cl6fwvjkui746" path="res://assets/player/foxy/idle/sprites/f-01.png" id="1_evafo"]
+[ext_resource type="Texture2D" uid="uid://cb5uex2rwk7jo" path="res://assets/player/foxy/idle/sprites/f-02.png" id="2_rhxt1"]
+[ext_resource type="Texture2D" uid="uid://dgubj36a3hart" path="res://assets/player/foxy/idle/sprites/f-03.png" id="3_52na4"]
+[ext_resource type="Texture2D" uid="uid://btjdv62ri7oel" path="res://assets/player/foxy/idle/sprites/f-04.png" id="4_ofqwq"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_b2hyj"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qe4n8"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_evafo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_rhxt1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_52na4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_ofqwq")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Node2D" type="Node2D" unique_id=1414533770]
+position = Vector2(53, 132)
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=423649339]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=257837444]
+shape = SubResource("CapsuleShape2D_b2hyj")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CharacterBody2D" unique_id=377813644]
+sprite_frames = SubResource("SpriteFrames_qe4n8")
